@@ -1,0 +1,1485 @@
+{
+  "description": "Exact hyperparameters exported from original saved models; only six final weight archives are distributed.",
+  "experiments": {
+    "seed_123_100000": {
+      "version": "v1",
+      "seed": 123,
+      "requested_timesteps": 100000,
+      "training_steps_recorded": 100096,
+      "training_budget_verified": true,
+      "metadata_source": "original best_model.zip/data, exported without loading serialized functions",
+      "original_best_model_sha256": "d9a932e2f3dba70b9a3a1b706d36d8865aa914d01cf11da039bab42b20495e58",
+      "weights_included": false,
+      "stable_baselines3_version": "2.6.0",
+      "model_metadata": {
+        "seed": 123,
+        "num_timesteps": 97280,
+        "learning_rate": 0.0003,
+        "n_steps": 128,
+        "batch_size": 32,
+        "n_epochs": 5,
+        "gamma": 0.99,
+        "gae_lambda": 0.95,
+        "ent_coef": 0.0,
+        "policy_kwargs": {
+          "net_arch": [
+            64,
+            64
+          ]
+        },
+        "clip_range": 0.2
+      },
+      "environment": {
+        "transaction_cost": 0.001,
+        "turnover_limit": null,
+        "etf_target_cap": null,
+        "rebalance": "weekly_last_close_to_next_week_first_open",
+        "reward": "net_log_return_minus_weekly_equal_weight_log_return",
+        "state_dim": 49,
+        "action_dim": 7,
+        "cash_return": 0.0
+      },
+      "data_split": "legacy_train_2012_2023_val_2024_2025_test_2026"
+    },
+    "seed_123_200000": {
+      "version": "v1",
+      "seed": 123,
+      "requested_timesteps": 200000,
+      "training_steps_recorded": 200064,
+      "training_budget_verified": true,
+      "metadata_source": "original best_model.zip/data, exported without loading serialized functions",
+      "original_best_model_sha256": "aaaca17e3e315c6745448ea5f23f9c51da0e6f2c6d0a4ce3e01ab32067c1651d",
+      "weights_included": false,
+      "stable_baselines3_version": "2.6.0",
+      "model_metadata": {
+        "seed": 123,
+        "num_timesteps": 179200,
+        "learning_rate": 0.0003,
+        "n_steps": 128,
+        "batch_size": 32,
+        "n_epochs": 5,
+        "gamma": 0.99,
+        "gae_lambda": 0.95,
+        "ent_coef": 0.0,
+        "policy_kwargs": {
+          "net_arch": [
+            64,
+            64
+          ]
+        },
+        "clip_range": 0.2
+      },
+      "environment": {
+        "transaction_cost": 0.001,
+        "turnover_limit": null,
+        "etf_target_cap": null,
+        "rebalance": "weekly_last_close_to_next_week_first_open",
+        "reward": "net_log_return_minus_weekly_equal_weight_log_return",
+        "state_dim": 49,
+        "action_dim": 7,
+        "cash_return": 0.0
+      },
+      "data_split": "legacy_train_2012_2023_val_2024_2025_test_2026"
+    },
+    "seed_202_100000": {
+      "version": "v1",
+      "seed": 202,
+      "requested_timesteps": 100000,
+      "training_steps_recorded": 100096,
+      "training_budget_verified": true,
+      "metadata_source": "original best_model.zip/data, exported without loading serialized functions",
+      "original_best_model_sha256": "213d2f6963a2b20eca252a662cb237849294ce1207b8ebfba09f17e2575a91d3",
+      "weights_included": false,
+      "stable_baselines3_version": "2.6.0",
+      "model_metadata": {
+        "seed": 202,
+        "num_timesteps": 100096,
+        "learning_rate": 0.0003,
+        "n_steps": 128,
+        "batch_size": 32,
+        "n_epochs": 5,
+        "gamma": 0.99,
+        "gae_lambda": 0.95,
+        "ent_coef": 0.0,
+        "policy_kwargs": {
+          "net_arch": [
+            64,
+            64
+          ]
+        },
+        "clip_range": 0.2
+      },
+      "environment": {
+        "transaction_cost": 0.001,
+        "turnover_limit": null,
+        "etf_target_cap": null,
+        "rebalance": "weekly_last_close_to_next_week_first_open",
+        "reward": "net_log_return_minus_weekly_equal_weight_log_return",
+        "state_dim": 49,
+        "action_dim": 7,
+        "cash_return": 0.0
+      },
+      "data_split": "legacy_train_2012_2023_val_2024_2025_test_2026"
+    },
+    "seed_202_200000": {
+      "version": "v1",
+      "seed": 202,
+      "requested_timesteps": 200000,
+      "training_steps_recorded": 200064,
+      "training_budget_verified": true,
+      "metadata_source": "original best_model.zip/data, exported without loading serialized functions",
+      "original_best_model_sha256": "575a7c9eebdabff6fdcbcedad9d1a8235e030eb223e797f39e3e94f747ccd93a",
+      "weights_included": false,
+      "stable_baselines3_version": "2.6.0",
+      "model_metadata": {
+        "seed": 202,
+        "num_timesteps": 153600,
+        "learning_rate": 0.0003,
+        "n_steps": 128,
+        "batch_size": 32,
+        "n_epochs": 5,
+        "gamma": 0.99,
+        "gae_lambda": 0.95,
+        "ent_coef": 0.0,
+        "policy_kwargs": {
+          "net_arch": [
+            64,
+            64
+          ]
+        },
+        "clip_range": 0.2
+      },
+      "environment": {
+        "transaction_cost": 0.001,
+        "turnover_limit": null,
+        "etf_target_cap": null,
+        "rebalance": "weekly_last_close_to_next_week_first_open",
+        "reward": "net_log_return_minus_weekly_equal_weight_log_return",
+        "state_dim": 49,
+        "action_dim": 7,
+        "cash_return": 0.0
+      },
+      "data_split": "legacy_train_2012_2023_val_2024_2025_test_2026"
+    },
+    "seed_42_100000": {
+      "version": "v1",
+      "seed": 42,
+      "requested_timesteps": 100000,
+      "training_steps_recorded": 100096,
+      "training_budget_verified": true,
+      "metadata_source": "original best_model.zip/data, exported without loading serialized functions",
+      "original_best_model_sha256": "87d45c8897aefdd8cb85aa3ee82079591fcae3984552a4db8b928a7c8602bb53",
+      "weights_included": false,
+      "stable_baselines3_version": "2.6.0",
+      "model_metadata": {
+        "seed": 42,
+        "num_timesteps": 92160,
+        "learning_rate": 0.0003,
+        "n_steps": 128,
+        "batch_size": 32,
+        "n_epochs": 5,
+        "gamma": 0.99,
+        "gae_lambda": 0.95,
+        "ent_coef": 0.0,
+        "policy_kwargs": {
+          "net_arch": [
+            64,
+            64
+          ]
+        },
+        "clip_range": 0.2
+      },
+      "environment": {
+        "transaction_cost": 0.001,
+        "turnover_limit": null,
+        "etf_target_cap": null,
+        "rebalance": "weekly_last_close_to_next_week_first_open",
+        "reward": "net_log_return_minus_weekly_equal_weight_log_return",
+        "state_dim": 49,
+        "action_dim": 7,
+        "cash_return": 0.0
+      },
+      "data_split": "legacy_train_2012_2023_val_2024_2025_test_2026"
+    },
+    "seed_42_200000": {
+      "version": "v1",
+      "seed": 42,
+      "requested_timesteps": 200000,
+      "training_steps_recorded": 200064,
+      "training_budget_verified": true,
+      "metadata_source": "original best_model.zip/data, exported without loading serialized functions",
+      "original_best_model_sha256": "548737dfddb47b4a7b75a871277ab31bf2410659ac57c4f119caacfa86ff56f2",
+      "weights_included": false,
+      "stable_baselines3_version": "2.6.0",
+      "model_metadata": {
+        "seed": 42,
+        "num_timesteps": 133120,
+        "learning_rate": 0.0003,
+        "n_steps": 128,
+        "batch_size": 32,
+        "n_epochs": 5,
+        "gamma": 0.99,
+        "gae_lambda": 0.95,
+        "ent_coef": 0.0,
+        "policy_kwargs": {
+          "net_arch": [
+            64,
+            64
+          ]
+        },
+        "clip_range": 0.2
+      },
+      "environment": {
+        "transaction_cost": 0.001,
+        "turnover_limit": null,
+        "etf_target_cap": null,
+        "rebalance": "weekly_last_close_to_next_week_first_open",
+        "reward": "net_log_return_minus_weekly_equal_weight_log_return",
+        "state_dim": 49,
+        "action_dim": 7,
+        "cash_return": 0.0
+      },
+      "data_split": "legacy_train_2012_2023_val_2024_2025_test_2026"
+    },
+    "seed_42_50000": {
+      "version": "v1",
+      "seed": 42,
+      "requested_timesteps": 50000,
+      "training_steps_recorded": 50048,
+      "training_budget_verified": true,
+      "metadata_source": "original best_model.zip/data, exported without loading serialized functions",
+      "original_best_model_sha256": "f5947645fc45670a4529812b319da68f7af97a38dc910e880112156a9e63e41f",
+      "weights_included": false,
+      "stable_baselines3_version": "2.6.0",
+      "model_metadata": {
+        "seed": 42,
+        "num_timesteps": 50048,
+        "learning_rate": 0.0003,
+        "n_steps": 128,
+        "batch_size": 32,
+        "n_epochs": 5,
+        "gamma": 0.99,
+        "gae_lambda": 0.95,
+        "ent_coef": 0.0,
+        "policy_kwargs": {
+          "net_arch": [
+            64,
+            64
+          ]
+        },
+        "clip_range": 0.2
+      },
+      "environment": {
+        "transaction_cost": 0.001,
+        "turnover_limit": null,
+        "etf_target_cap": null,
+        "rebalance": "weekly_last_close_to_next_week_first_open",
+        "reward": "net_log_return_minus_weekly_equal_weight_log_return",
+        "state_dim": 49,
+        "action_dim": 7,
+        "cash_return": 0.0
+      },
+      "data_split": "legacy_train_2012_2023_val_2024_2025_test_2026"
+    },
+    "v2_seed_123_100000": {
+      "version": "v2",
+      "seed": 123,
+      "requested_timesteps": 100000,
+      "training_steps_recorded": 100096,
+      "training_budget_verified": true,
+      "metadata_source": "original best_model.zip/data, exported without loading serialized functions",
+      "original_best_model_sha256": "0e276d047d62124f9e79c7645df9b1a88b71f87632b56d8d4f7c1e74f2990dc0",
+      "weights_included": false,
+      "stable_baselines3_version": "2.6.0",
+      "model_metadata": {
+        "seed": 123,
+        "num_timesteps": 92160,
+        "learning_rate": 0.0003,
+        "n_steps": 128,
+        "batch_size": 32,
+        "n_epochs": 5,
+        "gamma": 0.99,
+        "gae_lambda": 0.95,
+        "ent_coef": 0.0,
+        "policy_kwargs": {
+          "net_arch": [
+            64,
+            64
+          ]
+        },
+        "clip_range": 0.2
+      },
+      "environment": {
+        "transaction_cost": 0.001,
+        "turnover_limit": null,
+        "etf_target_cap": 0.4,
+        "rebalance": "weekly_last_close_to_next_week_first_open",
+        "reward": "net_log_return_minus_weekly_equal_weight_log_return",
+        "state_dim": 49,
+        "action_dim": 7,
+        "cash_return": 0.0
+      },
+      "data_split": "train_2012_2022_val_2023_2024_test_2025_2026"
+    },
+    "v2_seed_123_200000": {
+      "version": "v2",
+      "seed": 123,
+      "requested_timesteps": 200000,
+      "training_steps_recorded": 200064,
+      "training_budget_verified": true,
+      "metadata_source": "original best_model.zip/data, exported without loading serialized functions",
+      "original_best_model_sha256": "863956417e90a8ca66409610b5e8004b79aa89453bffb7e3837f55437b2baab9",
+      "weights_included": false,
+      "stable_baselines3_version": "2.6.0",
+      "model_metadata": {
+        "seed": 123,
+        "num_timesteps": 107520,
+        "learning_rate": 0.0003,
+        "n_steps": 128,
+        "batch_size": 32,
+        "n_epochs": 5,
+        "gamma": 0.99,
+        "gae_lambda": 0.95,
+        "ent_coef": 0.0,
+        "policy_kwargs": {
+          "net_arch": [
+            64,
+            64
+          ]
+        },
+        "clip_range": 0.2
+      },
+      "environment": {
+        "transaction_cost": 0.001,
+        "turnover_limit": null,
+        "etf_target_cap": 0.4,
+        "rebalance": "weekly_last_close_to_next_week_first_open",
+        "reward": "net_log_return_minus_weekly_equal_weight_log_return",
+        "state_dim": 49,
+        "action_dim": 7,
+        "cash_return": 0.0
+      },
+      "data_split": "train_2012_2022_val_2023_2024_test_2025_2026"
+    },
+    "v2_seed_123_50000": {
+      "version": "v2",
+      "seed": 123,
+      "requested_timesteps": 50000,
+      "training_steps_recorded": 50048,
+      "training_budget_verified": true,
+      "metadata_source": "original best_model.zip/data, exported without loading serialized functions",
+      "original_best_model_sha256": "36ce33f1e9cb21515e949bfb34e5d96214b9520172e0df6c815323dbf328eb48",
+      "weights_included": false,
+      "stable_baselines3_version": "2.6.0",
+      "model_metadata": {
+        "seed": 123,
+        "num_timesteps": 40960,
+        "learning_rate": 0.0003,
+        "n_steps": 128,
+        "batch_size": 32,
+        "n_epochs": 5,
+        "gamma": 0.99,
+        "gae_lambda": 0.95,
+        "ent_coef": 0.0,
+        "policy_kwargs": {
+          "net_arch": [
+            64,
+            64
+          ]
+        },
+        "clip_range": 0.2
+      },
+      "environment": {
+        "transaction_cost": 0.001,
+        "turnover_limit": null,
+        "etf_target_cap": 0.4,
+        "rebalance": "weekly_last_close_to_next_week_first_open",
+        "reward": "net_log_return_minus_weekly_equal_weight_log_return",
+        "state_dim": 49,
+        "action_dim": 7,
+        "cash_return": 0.0
+      },
+      "data_split": "train_2012_2022_val_2023_2024_test_2025_2026"
+    },
+    "v2_seed_202_100000": {
+      "version": "v2",
+      "seed": 202,
+      "requested_timesteps": 100000,
+      "training_steps_recorded": 100096,
+      "training_budget_verified": true,
+      "metadata_source": "original best_model.zip/data, exported without loading serialized functions",
+      "original_best_model_sha256": "a5245fbb1f221541e49820886ae1680e8d330eb71eeeceea61e8a5facd751df9",
+      "weights_included": false,
+      "stable_baselines3_version": "2.6.0",
+      "model_metadata": {
+        "seed": 202,
+        "num_timesteps": 66560,
+        "learning_rate": 0.0003,
+        "n_steps": 128,
+        "batch_size": 32,
+        "n_epochs": 5,
+        "gamma": 0.99,
+        "gae_lambda": 0.95,
+        "ent_coef": 0.0,
+        "policy_kwargs": {
+          "net_arch": [
+            64,
+            64
+          ]
+        },
+        "clip_range": 0.2
+      },
+      "environment": {
+        "transaction_cost": 0.001,
+        "turnover_limit": null,
+        "etf_target_cap": 0.4,
+        "rebalance": "weekly_last_close_to_next_week_first_open",
+        "reward": "net_log_return_minus_weekly_equal_weight_log_return",
+        "state_dim": 49,
+        "action_dim": 7,
+        "cash_return": 0.0
+      },
+      "data_split": "train_2012_2022_val_2023_2024_test_2025_2026"
+    },
+    "v2_seed_202_200000": {
+      "version": "v2",
+      "seed": 202,
+      "requested_timesteps": 200000,
+      "training_steps_recorded": 200064,
+      "training_budget_verified": true,
+      "metadata_source": "original best_model.zip/data, exported without loading serialized functions",
+      "original_best_model_sha256": "3fec251ba679c008fece6814d9353c330e7755bf14e78888467c848e8ab3b687",
+      "weights_included": false,
+      "stable_baselines3_version": "2.6.0",
+      "model_metadata": {
+        "seed": 202,
+        "num_timesteps": 66560,
+        "learning_rate": 0.0003,
+        "n_steps": 128,
+        "batch_size": 32,
+        "n_epochs": 5,
+        "gamma": 0.99,
+        "gae_lambda": 0.95,
+        "ent_coef": 0.0,
+        "policy_kwargs": {
+          "net_arch": [
+            64,
+            64
+          ]
+        },
+        "clip_range": 0.2
+      },
+      "environment": {
+        "transaction_cost": 0.001,
+        "turnover_limit": null,
+        "etf_target_cap": 0.4,
+        "rebalance": "weekly_last_close_to_next_week_first_open",
+        "reward": "net_log_return_minus_weekly_equal_weight_log_return",
+        "state_dim": 49,
+        "action_dim": 7,
+        "cash_return": 0.0
+      },
+      "data_split": "train_2012_2022_val_2023_2024_test_2025_2026"
+    },
+    "v2_seed_202_50000": {
+      "version": "v2",
+      "seed": 202,
+      "requested_timesteps": 50000,
+      "training_steps_recorded": 50048,
+      "training_budget_verified": true,
+      "metadata_source": "original best_model.zip/data, exported without loading serialized functions",
+      "original_best_model_sha256": "a75966919d4d13aad2be05c735167860e76bf9ceedd206484d1a3fa02a92c8a2",
+      "weights_included": false,
+      "stable_baselines3_version": "2.6.0",
+      "model_metadata": {
+        "seed": 202,
+        "num_timesteps": 46080,
+        "learning_rate": 0.0003,
+        "n_steps": 128,
+        "batch_size": 32,
+        "n_epochs": 5,
+        "gamma": 0.99,
+        "gae_lambda": 0.95,
+        "ent_coef": 0.0,
+        "policy_kwargs": {
+          "net_arch": [
+            64,
+            64
+          ]
+        },
+        "clip_range": 0.2
+      },
+      "environment": {
+        "transaction_cost": 0.001,
+        "turnover_limit": null,
+        "etf_target_cap": 0.4,
+        "rebalance": "weekly_last_close_to_next_week_first_open",
+        "reward": "net_log_return_minus_weekly_equal_weight_log_return",
+        "state_dim": 49,
+        "action_dim": 7,
+        "cash_return": 0.0
+      },
+      "data_split": "train_2012_2022_val_2023_2024_test_2025_2026"
+    },
+    "v2_seed_42_100000": {
+      "version": "v2",
+      "seed": 42,
+      "requested_timesteps": 100000,
+      "training_steps_recorded": 15360,
+      "training_budget_verified": false,
+      "metadata_source": "original best_model.zip/data, exported without loading serialized functions",
+      "original_best_model_sha256": "7897bc812b64a7793721ff1d200a9584d34a31f55a068660d8dc7716bda38805",
+      "weights_included": false,
+      "stable_baselines3_version": "2.6.0",
+      "model_metadata": {
+        "seed": 42,
+        "num_timesteps": 5120,
+        "learning_rate": 0.0003,
+        "n_steps": 128,
+        "batch_size": 32,
+        "n_epochs": 5,
+        "gamma": 0.99,
+        "gae_lambda": 0.95,
+        "ent_coef": 0.0,
+        "policy_kwargs": {
+          "net_arch": [
+            64,
+            64
+          ]
+        },
+        "clip_range": 0.2
+      },
+      "environment": {
+        "transaction_cost": 0.001,
+        "turnover_limit": null,
+        "etf_target_cap": 0.4,
+        "rebalance": "weekly_last_close_to_next_week_first_open",
+        "reward": "net_log_return_minus_weekly_equal_weight_log_return",
+        "state_dim": 49,
+        "action_dim": 7,
+        "cash_return": 0.0
+      },
+      "data_split": "train_2012_2022_val_2023_2024_test_2025_2026"
+    },
+    "v2_seed_42_200000": {
+      "version": "v2",
+      "seed": 42,
+      "requested_timesteps": 200000,
+      "training_steps_recorded": 200064,
+      "training_budget_verified": true,
+      "metadata_source": "original best_model.zip/data, exported without loading serialized functions",
+      "original_best_model_sha256": "26523e8143cb5c29af96a20b2558e75d20fd4457660cb6b64919d6874cba2e41",
+      "weights_included": false,
+      "stable_baselines3_version": "2.6.0",
+      "model_metadata": {
+        "seed": 42,
+        "num_timesteps": 5120,
+        "learning_rate": 0.0003,
+        "n_steps": 128,
+        "batch_size": 32,
+        "n_epochs": 5,
+        "gamma": 0.99,
+        "gae_lambda": 0.95,
+        "ent_coef": 0.0,
+        "policy_kwargs": {
+          "net_arch": [
+            64,
+            64
+          ]
+        },
+        "clip_range": 0.2
+      },
+      "environment": {
+        "transaction_cost": 0.001,
+        "turnover_limit": null,
+        "etf_target_cap": 0.4,
+        "rebalance": "weekly_last_close_to_next_week_first_open",
+        "reward": "net_log_return_minus_weekly_equal_weight_log_return",
+        "state_dim": 49,
+        "action_dim": 7,
+        "cash_return": 0.0
+      },
+      "data_split": "train_2012_2022_val_2023_2024_test_2025_2026"
+    },
+    "v2_seed_42_50000": {
+      "version": "v2",
+      "seed": 42,
+      "requested_timesteps": 50000,
+      "training_steps_recorded": 50048,
+      "training_budget_verified": true,
+      "metadata_source": "original best_model.zip/data, exported without loading serialized functions",
+      "original_best_model_sha256": "a6048ed346a1d2c1640c8e71cfa3dab834b1328450e278a8179a837db0953b4f",
+      "weights_included": false,
+      "stable_baselines3_version": "2.6.0",
+      "model_metadata": {
+        "seed": 42,
+        "num_timesteps": 5120,
+        "learning_rate": 0.0003,
+        "n_steps": 128,
+        "batch_size": 32,
+        "n_epochs": 5,
+        "gamma": 0.99,
+        "gae_lambda": 0.95,
+        "ent_coef": 0.0,
+        "policy_kwargs": {
+          "net_arch": [
+            64,
+            64
+          ]
+        },
+        "clip_range": 0.2
+      },
+      "environment": {
+        "transaction_cost": 0.001,
+        "turnover_limit": null,
+        "etf_target_cap": 0.4,
+        "rebalance": "weekly_last_close_to_next_week_first_open",
+        "reward": "net_log_return_minus_weekly_equal_weight_log_return",
+        "state_dim": 49,
+        "action_dim": 7,
+        "cash_return": 0.0
+      },
+      "data_split": "train_2012_2022_val_2023_2024_test_2025_2026"
+    },
+    "v3_seed_123_100000": {
+      "version": "v3",
+      "seed": 123,
+      "requested_timesteps": 100000,
+      "training_steps_recorded": 100096,
+      "training_budget_verified": true,
+      "metadata_source": "original best_model.zip/data, exported without loading serialized functions",
+      "original_best_model_sha256": "fab2d5a41bd73043dfc15bf72b11b79daf006125a5ba324901597607c9343ba3",
+      "weights_included": false,
+      "stable_baselines3_version": "2.6.0",
+      "model_metadata": {
+        "seed": 123,
+        "num_timesteps": 97280,
+        "learning_rate": 0.0001,
+        "n_steps": 128,
+        "batch_size": 32,
+        "n_epochs": 5,
+        "gamma": 0.99,
+        "gae_lambda": 0.95,
+        "ent_coef": 0.0,
+        "policy_kwargs": {
+          "net_arch": [
+            64,
+            64
+          ]
+        },
+        "clip_range": 0.2
+      },
+      "environment": {
+        "transaction_cost": 0.001,
+        "turnover_limit": null,
+        "etf_target_cap": 0.4,
+        "rebalance": "weekly_last_close_to_next_week_first_open",
+        "reward": "net_log_return_minus_weekly_equal_weight_log_return",
+        "state_dim": 49,
+        "action_dim": 7,
+        "cash_return": 0.0
+      },
+      "data_split": "train_2012_2022_val_2023_2024_test_2025_2026"
+    },
+    "v3_seed_123_200000": {
+      "version": "v3",
+      "seed": 123,
+      "requested_timesteps": 200000,
+      "training_steps_recorded": 200064,
+      "training_budget_verified": true,
+      "metadata_source": "original best_model.zip/data, exported without loading serialized functions",
+      "original_best_model_sha256": "11a47c040732f8b4881c0ca0f3307a82adfa0494605feaa45aaed822b8631bbc",
+      "weights_included": true,
+      "stable_baselines3_version": "2.6.0",
+      "model_metadata": {
+        "seed": 123,
+        "num_timesteps": 168960,
+        "learning_rate": 0.0001,
+        "n_steps": 128,
+        "batch_size": 32,
+        "n_epochs": 5,
+        "gamma": 0.99,
+        "gae_lambda": 0.95,
+        "ent_coef": 0.0,
+        "policy_kwargs": {
+          "net_arch": [
+            64,
+            64
+          ]
+        },
+        "clip_range": 0.2
+      },
+      "environment": {
+        "transaction_cost": 0.001,
+        "turnover_limit": null,
+        "etf_target_cap": 0.4,
+        "rebalance": "weekly_last_close_to_next_week_first_open",
+        "reward": "net_log_return_minus_weekly_equal_weight_log_return",
+        "state_dim": 49,
+        "action_dim": 7,
+        "cash_return": 0.0
+      },
+      "data_split": "train_2012_2022_val_2023_2024_test_2025_2026"
+    },
+    "v3_seed_202_100000": {
+      "version": "v3",
+      "seed": 202,
+      "requested_timesteps": 100000,
+      "training_steps_recorded": 100096,
+      "training_budget_verified": true,
+      "metadata_source": "original best_model.zip/data, exported without loading serialized functions",
+      "original_best_model_sha256": "efa6f55c7cae8df3ee417315020018b7e5e4a448497e0ce4dbe188a34ef744e4",
+      "weights_included": false,
+      "stable_baselines3_version": "2.6.0",
+      "model_metadata": {
+        "seed": 202,
+        "num_timesteps": 71680,
+        "learning_rate": 0.0001,
+        "n_steps": 128,
+        "batch_size": 32,
+        "n_epochs": 5,
+        "gamma": 0.99,
+        "gae_lambda": 0.95,
+        "ent_coef": 0.0,
+        "policy_kwargs": {
+          "net_arch": [
+            64,
+            64
+          ]
+        },
+        "clip_range": 0.2
+      },
+      "environment": {
+        "transaction_cost": 0.001,
+        "turnover_limit": null,
+        "etf_target_cap": 0.4,
+        "rebalance": "weekly_last_close_to_next_week_first_open",
+        "reward": "net_log_return_minus_weekly_equal_weight_log_return",
+        "state_dim": 49,
+        "action_dim": 7,
+        "cash_return": 0.0
+      },
+      "data_split": "train_2012_2022_val_2023_2024_test_2025_2026"
+    },
+    "v3_seed_202_200000": {
+      "version": "v3",
+      "seed": 202,
+      "requested_timesteps": 200000,
+      "training_steps_recorded": 200064,
+      "training_budget_verified": true,
+      "metadata_source": "original best_model.zip/data, exported without loading serialized functions",
+      "original_best_model_sha256": "21855ad83e783030671f7a3ed4951cc12e658269f6b8590c1d66e66a5dd6427f",
+      "weights_included": true,
+      "stable_baselines3_version": "2.6.0",
+      "model_metadata": {
+        "seed": 202,
+        "num_timesteps": 163840,
+        "learning_rate": 0.0001,
+        "n_steps": 128,
+        "batch_size": 32,
+        "n_epochs": 5,
+        "gamma": 0.99,
+        "gae_lambda": 0.95,
+        "ent_coef": 0.0,
+        "policy_kwargs": {
+          "net_arch": [
+            64,
+            64
+          ]
+        },
+        "clip_range": 0.2
+      },
+      "environment": {
+        "transaction_cost": 0.001,
+        "turnover_limit": null,
+        "etf_target_cap": 0.4,
+        "rebalance": "weekly_last_close_to_next_week_first_open",
+        "reward": "net_log_return_minus_weekly_equal_weight_log_return",
+        "state_dim": 49,
+        "action_dim": 7,
+        "cash_return": 0.0
+      },
+      "data_split": "train_2012_2022_val_2023_2024_test_2025_2026"
+    },
+    "v3_seed_42_100000": {
+      "version": "v3",
+      "seed": 42,
+      "requested_timesteps": 100000,
+      "training_steps_recorded": 100096,
+      "training_budget_verified": true,
+      "metadata_source": "original best_model.zip/data, exported without loading serialized functions",
+      "original_best_model_sha256": "0714f9abe284e7b53109d25b54449d88b6e764bf00d5bf8354da5d8ccf9ff19c",
+      "weights_included": false,
+      "stable_baselines3_version": "2.6.0",
+      "model_metadata": {
+        "seed": 42,
+        "num_timesteps": 100096,
+        "learning_rate": 0.0001,
+        "n_steps": 128,
+        "batch_size": 32,
+        "n_epochs": 5,
+        "gamma": 0.99,
+        "gae_lambda": 0.95,
+        "ent_coef": 0.0,
+        "policy_kwargs": {
+          "net_arch": [
+            64,
+            64
+          ]
+        },
+        "clip_range": 0.2
+      },
+      "environment": {
+        "transaction_cost": 0.001,
+        "turnover_limit": null,
+        "etf_target_cap": 0.4,
+        "rebalance": "weekly_last_close_to_next_week_first_open",
+        "reward": "net_log_return_minus_weekly_equal_weight_log_return",
+        "state_dim": 49,
+        "action_dim": 7,
+        "cash_return": 0.0
+      },
+      "data_split": "train_2012_2022_val_2023_2024_test_2025_2026"
+    },
+    "v3_seed_42_200000": {
+      "version": "v3",
+      "seed": 42,
+      "requested_timesteps": 200000,
+      "training_steps_recorded": 200064,
+      "training_budget_verified": true,
+      "metadata_source": "original best_model.zip/data, exported without loading serialized functions",
+      "original_best_model_sha256": "eae730d383766012a46d6e09c73e0fcb7b7539b1652ece2820f78f1e151aa60f",
+      "weights_included": true,
+      "stable_baselines3_version": "2.6.0",
+      "model_metadata": {
+        "seed": 42,
+        "num_timesteps": 179200,
+        "learning_rate": 0.0001,
+        "n_steps": 128,
+        "batch_size": 32,
+        "n_epochs": 5,
+        "gamma": 0.99,
+        "gae_lambda": 0.95,
+        "ent_coef": 0.0,
+        "policy_kwargs": {
+          "net_arch": [
+            64,
+            64
+          ]
+        },
+        "clip_range": 0.2
+      },
+      "environment": {
+        "transaction_cost": 0.001,
+        "turnover_limit": null,
+        "etf_target_cap": 0.4,
+        "rebalance": "weekly_last_close_to_next_week_first_open",
+        "reward": "net_log_return_minus_weekly_equal_weight_log_return",
+        "state_dim": 49,
+        "action_dim": 7,
+        "cash_return": 0.0
+      },
+      "data_split": "train_2012_2022_val_2023_2024_test_2025_2026"
+    },
+    "v4_seed_123_100000": {
+      "version": "v4",
+      "seed": 123,
+      "requested_timesteps": 100000,
+      "training_steps_recorded": 100096,
+      "training_budget_verified": true,
+      "metadata_source": "original best_model.zip/data, exported without loading serialized functions",
+      "original_best_model_sha256": "100017ebe81e06025f5919bba287511f459b6f61b3f0e122d88182fb38f2a6a6",
+      "weights_included": false,
+      "stable_baselines3_version": "2.6.0",
+      "model_metadata": {
+        "seed": 123,
+        "num_timesteps": 97280,
+        "learning_rate": 0.0001,
+        "n_steps": 128,
+        "batch_size": 32,
+        "n_epochs": 5,
+        "gamma": 0.99,
+        "gae_lambda": 0.95,
+        "ent_coef": 0.0,
+        "policy_kwargs": {
+          "net_arch": [
+            32,
+            32
+          ]
+        },
+        "clip_range": 0.2
+      },
+      "environment": {
+        "transaction_cost": 0.001,
+        "turnover_limit": null,
+        "etf_target_cap": 0.4,
+        "rebalance": "weekly_last_close_to_next_week_first_open",
+        "reward": "net_log_return_minus_weekly_equal_weight_log_return",
+        "state_dim": 49,
+        "action_dim": 7,
+        "cash_return": 0.0
+      },
+      "data_split": "train_2012_2022_val_2023_2024_test_2025_2026"
+    },
+    "v4_seed_202_100000": {
+      "version": "v4",
+      "seed": 202,
+      "requested_timesteps": 100000,
+      "training_steps_recorded": 100096,
+      "training_budget_verified": true,
+      "metadata_source": "original best_model.zip/data, exported without loading serialized functions",
+      "original_best_model_sha256": "6d41a092a97c30073c875eeb310f53092fc33be6e0482457872da78d7d9a11ed",
+      "weights_included": false,
+      "stable_baselines3_version": "2.6.0",
+      "model_metadata": {
+        "seed": 202,
+        "num_timesteps": 100096,
+        "learning_rate": 0.0001,
+        "n_steps": 128,
+        "batch_size": 32,
+        "n_epochs": 5,
+        "gamma": 0.99,
+        "gae_lambda": 0.95,
+        "ent_coef": 0.0,
+        "policy_kwargs": {
+          "net_arch": [
+            32,
+            32
+          ]
+        },
+        "clip_range": 0.2
+      },
+      "environment": {
+        "transaction_cost": 0.001,
+        "turnover_limit": null,
+        "etf_target_cap": 0.4,
+        "rebalance": "weekly_last_close_to_next_week_first_open",
+        "reward": "net_log_return_minus_weekly_equal_weight_log_return",
+        "state_dim": 49,
+        "action_dim": 7,
+        "cash_return": 0.0
+      },
+      "data_split": "train_2012_2022_val_2023_2024_test_2025_2026"
+    },
+    "v4_seed_42_100000": {
+      "version": "v4",
+      "seed": 42,
+      "requested_timesteps": 100000,
+      "training_steps_recorded": 100096,
+      "training_budget_verified": true,
+      "metadata_source": "original best_model.zip/data, exported without loading serialized functions",
+      "original_best_model_sha256": "8f8261091e434ed67279163149f750f58a18959383e1d568883348aa2d12d892",
+      "weights_included": false,
+      "stable_baselines3_version": "2.6.0",
+      "model_metadata": {
+        "seed": 42,
+        "num_timesteps": 5120,
+        "learning_rate": 0.0001,
+        "n_steps": 128,
+        "batch_size": 32,
+        "n_epochs": 5,
+        "gamma": 0.99,
+        "gae_lambda": 0.95,
+        "ent_coef": 0.0,
+        "policy_kwargs": {
+          "net_arch": [
+            32,
+            32
+          ]
+        },
+        "clip_range": 0.2
+      },
+      "environment": {
+        "transaction_cost": 0.001,
+        "turnover_limit": null,
+        "etf_target_cap": 0.4,
+        "rebalance": "weekly_last_close_to_next_week_first_open",
+        "reward": "net_log_return_minus_weekly_equal_weight_log_return",
+        "state_dim": 49,
+        "action_dim": 7,
+        "cash_return": 0.0
+      },
+      "data_split": "train_2012_2022_val_2023_2024_test_2025_2026"
+    },
+    "v5_seed_123_200000": {
+      "version": "v5",
+      "seed": 123,
+      "requested_timesteps": 200000,
+      "training_steps_recorded": 200064,
+      "training_budget_verified": true,
+      "metadata_source": "original best_model.zip/data, exported without loading serialized functions",
+      "original_best_model_sha256": "34710eb324aca1c3ae177056e8116994342e6d3d3e8278c55b58534cddd4ff79",
+      "weights_included": false,
+      "stable_baselines3_version": "2.6.0",
+      "model_metadata": {
+        "seed": 123,
+        "num_timesteps": 200064,
+        "learning_rate": 0.0001,
+        "n_steps": 128,
+        "batch_size": 32,
+        "n_epochs": 5,
+        "gamma": 0.99,
+        "gae_lambda": 0.95,
+        "ent_coef": 0.0,
+        "policy_kwargs": {
+          "net_arch": [
+            64,
+            64
+          ]
+        },
+        "clip_range": 0.2
+      },
+      "environment": {
+        "transaction_cost": 0.001,
+        "turnover_limit": 0.3,
+        "etf_target_cap": 0.4,
+        "rebalance": "weekly_last_close_to_next_week_first_open",
+        "reward": "net_log_return_minus_weekly_equal_weight_log_return",
+        "state_dim": 49,
+        "action_dim": 7,
+        "cash_return": 0.0
+      },
+      "data_split": "train_2012_2022_val_2023_2024_test_2025_2026"
+    },
+    "v5_seed_202_200000": {
+      "version": "v5",
+      "seed": 202,
+      "requested_timesteps": 200000,
+      "training_steps_recorded": 200064,
+      "training_budget_verified": true,
+      "metadata_source": "original best_model.zip/data, exported without loading serialized functions",
+      "original_best_model_sha256": "0119bc07ac8311dd85513584dee1d47391040f3e33c1439a2a0a01e0a44b73ca",
+      "weights_included": false,
+      "stable_baselines3_version": "2.6.0",
+      "model_metadata": {
+        "seed": 202,
+        "num_timesteps": 168960,
+        "learning_rate": 0.0001,
+        "n_steps": 128,
+        "batch_size": 32,
+        "n_epochs": 5,
+        "gamma": 0.99,
+        "gae_lambda": 0.95,
+        "ent_coef": 0.0,
+        "policy_kwargs": {
+          "net_arch": [
+            64,
+            64
+          ]
+        },
+        "clip_range": 0.2
+      },
+      "environment": {
+        "transaction_cost": 0.001,
+        "turnover_limit": 0.3,
+        "etf_target_cap": 0.4,
+        "rebalance": "weekly_last_close_to_next_week_first_open",
+        "reward": "net_log_return_minus_weekly_equal_weight_log_return",
+        "state_dim": 49,
+        "action_dim": 7,
+        "cash_return": 0.0
+      },
+      "data_split": "train_2012_2022_val_2023_2024_test_2025_2026"
+    },
+    "v5_seed_42_200000": {
+      "version": "v5",
+      "seed": 42,
+      "requested_timesteps": 200000,
+      "training_steps_recorded": 200064,
+      "training_budget_verified": true,
+      "metadata_source": "original best_model.zip/data, exported without loading serialized functions",
+      "original_best_model_sha256": "0dfba07882f1a0cbbc2e5c4caa8d02706a6209418666c1624c522417afd271e8",
+      "weights_included": false,
+      "stable_baselines3_version": "2.6.0",
+      "model_metadata": {
+        "seed": 42,
+        "num_timesteps": 184320,
+        "learning_rate": 0.0001,
+        "n_steps": 128,
+        "batch_size": 32,
+        "n_epochs": 5,
+        "gamma": 0.99,
+        "gae_lambda": 0.95,
+        "ent_coef": 0.0,
+        "policy_kwargs": {
+          "net_arch": [
+            64,
+            64
+          ]
+        },
+        "clip_range": 0.2
+      },
+      "environment": {
+        "transaction_cost": 0.001,
+        "turnover_limit": 0.3,
+        "etf_target_cap": 0.4,
+        "rebalance": "weekly_last_close_to_next_week_first_open",
+        "reward": "net_log_return_minus_weekly_equal_weight_log_return",
+        "state_dim": 49,
+        "action_dim": 7,
+        "cash_return": 0.0
+      },
+      "data_split": "train_2012_2022_val_2023_2024_test_2025_2026"
+    },
+    "v6_seed_123_200000": {
+      "version": "v6",
+      "seed": 123,
+      "requested_timesteps": 200000,
+      "training_steps_recorded": 200064,
+      "training_budget_verified": true,
+      "metadata_source": "original best_model.zip/data, exported without loading serialized functions",
+      "original_best_model_sha256": "9c371f6deb039e685a7493605aa7707ba6546be095eecddc4f645834accffd1a",
+      "weights_included": true,
+      "stable_baselines3_version": "2.6.0",
+      "model_metadata": {
+        "seed": 123,
+        "num_timesteps": 112640,
+        "learning_rate": 0.0001,
+        "n_steps": 128,
+        "batch_size": 32,
+        "n_epochs": 5,
+        "gamma": 0.99,
+        "gae_lambda": 0.95,
+        "ent_coef": 0.0,
+        "policy_kwargs": {
+          "net_arch": [
+            64,
+            64
+          ]
+        },
+        "clip_range": 0.2
+      },
+      "environment": {
+        "transaction_cost": 0.001,
+        "turnover_limit": 0.5,
+        "etf_target_cap": 0.4,
+        "rebalance": "weekly_last_close_to_next_week_first_open",
+        "reward": "net_log_return_minus_weekly_equal_weight_log_return",
+        "state_dim": 49,
+        "action_dim": 7,
+        "cash_return": 0.0
+      },
+      "data_split": "train_2012_2022_val_2023_2024_test_2025_2026"
+    },
+    "v6_seed_202_200000": {
+      "version": "v6",
+      "seed": 202,
+      "requested_timesteps": 200000,
+      "training_steps_recorded": 200064,
+      "training_budget_verified": true,
+      "metadata_source": "original best_model.zip/data, exported without loading serialized functions",
+      "original_best_model_sha256": "1d284370567a067a229e90c6b5074508b7b63ace6c0428bc47340bc107f0ed78",
+      "weights_included": true,
+      "stable_baselines3_version": "2.6.0",
+      "model_metadata": {
+        "seed": 202,
+        "num_timesteps": 148480,
+        "learning_rate": 0.0001,
+        "n_steps": 128,
+        "batch_size": 32,
+        "n_epochs": 5,
+        "gamma": 0.99,
+        "gae_lambda": 0.95,
+        "ent_coef": 0.0,
+        "policy_kwargs": {
+          "net_arch": [
+            64,
+            64
+          ]
+        },
+        "clip_range": 0.2
+      },
+      "environment": {
+        "transaction_cost": 0.001,
+        "turnover_limit": 0.5,
+        "etf_target_cap": 0.4,
+        "rebalance": "weekly_last_close_to_next_week_first_open",
+        "reward": "net_log_return_minus_weekly_equal_weight_log_return",
+        "state_dim": 49,
+        "action_dim": 7,
+        "cash_return": 0.0
+      },
+      "data_split": "train_2012_2022_val_2023_2024_test_2025_2026"
+    },
+    "v6_seed_42_200000": {
+      "version": "v6",
+      "seed": 42,
+      "requested_timesteps": 200000,
+      "training_steps_recorded": 200064,
+      "training_budget_verified": true,
+      "metadata_source": "original best_model.zip/data, exported without loading serialized functions",
+      "original_best_model_sha256": "a475dcc1d18c813dca185552a99e37b3723ee675d466e9d60aa0f8e241a5243f",
+      "weights_included": true,
+      "stable_baselines3_version": "2.6.0",
+      "model_metadata": {
+        "seed": 42,
+        "num_timesteps": 184320,
+        "learning_rate": 0.0001,
+        "n_steps": 128,
+        "batch_size": 32,
+        "n_epochs": 5,
+        "gamma": 0.99,
+        "gae_lambda": 0.95,
+        "ent_coef": 0.0,
+        "policy_kwargs": {
+          "net_arch": [
+            64,
+            64
+          ]
+        },
+        "clip_range": 0.2
+      },
+      "environment": {
+        "transaction_cost": 0.001,
+        "turnover_limit": 0.5,
+        "etf_target_cap": 0.4,
+        "rebalance": "weekly_last_close_to_next_week_first_open",
+        "reward": "net_log_return_minus_weekly_equal_weight_log_return",
+        "state_dim": 49,
+        "action_dim": 7,
+        "cash_return": 0.0
+      },
+      "data_split": "train_2012_2022_val_2023_2024_test_2025_2026"
+    },
+    "v7_seed_123_200000": {
+      "version": "v7",
+      "seed": 123,
+      "requested_timesteps": 200000,
+      "training_steps_recorded": 200064,
+      "training_budget_verified": true,
+      "metadata_source": "original best_model.zip/data, exported without loading serialized functions",
+      "original_best_model_sha256": "a735f9fa4e1c218e665cb93ada5dce46db9f738eae3465f8a986c27184c45958",
+      "weights_included": false,
+      "stable_baselines3_version": "2.6.0",
+      "model_metadata": {
+        "seed": 123,
+        "num_timesteps": 148480,
+        "learning_rate": 0.0001,
+        "n_steps": 128,
+        "batch_size": 32,
+        "n_epochs": 5,
+        "gamma": 0.95,
+        "gae_lambda": 0.95,
+        "ent_coef": 0.0,
+        "policy_kwargs": {
+          "net_arch": [
+            64,
+            64
+          ]
+        },
+        "clip_range": 0.2
+      },
+      "environment": {
+        "transaction_cost": 0.001,
+        "turnover_limit": 0.5,
+        "etf_target_cap": 0.4,
+        "rebalance": "weekly_last_close_to_next_week_first_open",
+        "reward": "net_log_return_minus_weekly_equal_weight_log_return",
+        "state_dim": 49,
+        "action_dim": 7,
+        "cash_return": 0.0
+      },
+      "data_split": "train_2012_2022_val_2023_2024_test_2025_2026"
+    },
+    "v7_seed_202_200000": {
+      "version": "v7",
+      "seed": 202,
+      "requested_timesteps": 200000,
+      "training_steps_recorded": 200064,
+      "training_budget_verified": true,
+      "metadata_source": "original best_model.zip/data, exported without loading serialized functions",
+      "original_best_model_sha256": "f68b51077e890c9f912cd42fa27e5f71f84a87688f9bc438ce3bd8a74263e066",
+      "weights_included": false,
+      "stable_baselines3_version": "2.6.0",
+      "model_metadata": {
+        "seed": 202,
+        "num_timesteps": 163840,
+        "learning_rate": 0.0001,
+        "n_steps": 128,
+        "batch_size": 32,
+        "n_epochs": 5,
+        "gamma": 0.95,
+        "gae_lambda": 0.95,
+        "ent_coef": 0.0,
+        "policy_kwargs": {
+          "net_arch": [
+            64,
+            64
+          ]
+        },
+        "clip_range": 0.2
+      },
+      "environment": {
+        "transaction_cost": 0.001,
+        "turnover_limit": 0.5,
+        "etf_target_cap": 0.4,
+        "rebalance": "weekly_last_close_to_next_week_first_open",
+        "reward": "net_log_return_minus_weekly_equal_weight_log_return",
+        "state_dim": 49,
+        "action_dim": 7,
+        "cash_return": 0.0
+      },
+      "data_split": "train_2012_2022_val_2023_2024_test_2025_2026"
+    },
+    "v7_seed_42_200000": {
+      "version": "v7",
+      "seed": 42,
+      "requested_timesteps": 200000,
+      "training_steps_recorded": 200064,
+      "training_budget_verified": true,
+      "metadata_source": "original best_model.zip/data, exported without loading serialized functions",
+      "original_best_model_sha256": "a9f6b68b8f11000760e4a6ea84720ca6f920b95ea7855f15c664dad7d49b2ef5",
+      "weights_included": false,
+      "stable_baselines3_version": "2.6.0",
+      "model_metadata": {
+        "seed": 42,
+        "num_timesteps": 117760,
+        "learning_rate": 0.0001,
+        "n_steps": 128,
+        "batch_size": 32,
+        "n_epochs": 5,
+        "gamma": 0.95,
+        "gae_lambda": 0.95,
+        "ent_coef": 0.0,
+        "policy_kwargs": {
+          "net_arch": [
+            64,
+            64
+          ]
+        },
+        "clip_range": 0.2
+      },
+      "environment": {
+        "transaction_cost": 0.001,
+        "turnover_limit": 0.5,
+        "etf_target_cap": 0.4,
+        "rebalance": "weekly_last_close_to_next_week_first_open",
+        "reward": "net_log_return_minus_weekly_equal_weight_log_return",
+        "state_dim": 49,
+        "action_dim": 7,
+        "cash_return": 0.0
+      },
+      "data_split": "train_2012_2022_val_2023_2024_test_2025_2026"
+    },
+    "v8_seed_123_200000": {
+      "version": "v8",
+      "seed": 123,
+      "requested_timesteps": 200000,
+      "training_steps_recorded": 200064,
+      "training_budget_verified": true,
+      "metadata_source": "original best_model.zip/data, exported without loading serialized functions",
+      "original_best_model_sha256": "94a9f0fecdc9431817ea21e60b9e72744ac8051d828a91fdea7be1a57c010076",
+      "weights_included": false,
+      "stable_baselines3_version": "2.6.0",
+      "model_metadata": {
+        "seed": 123,
+        "num_timesteps": 189440,
+        "learning_rate": 0.0001,
+        "n_steps": 128,
+        "batch_size": 64,
+        "n_epochs": 5,
+        "gamma": 0.95,
+        "gae_lambda": 0.99,
+        "ent_coef": 0.0,
+        "policy_kwargs": {
+          "net_arch": [
+            64,
+            64
+          ]
+        },
+        "clip_range": 0.2
+      },
+      "environment": {
+        "transaction_cost": 0.001,
+        "turnover_limit": 0.5,
+        "etf_target_cap": 0.4,
+        "rebalance": "weekly_last_close_to_next_week_first_open",
+        "reward": "net_log_return_minus_weekly_equal_weight_log_return",
+        "state_dim": 49,
+        "action_dim": 7,
+        "cash_return": 0.0
+      },
+      "data_split": "train_2012_2022_val_2023_2024_test_2025_2026"
+    },
+    "v8_seed_202_200000": {
+      "version": "v8",
+      "seed": 202,
+      "requested_timesteps": 200000,
+      "training_steps_recorded": 200064,
+      "training_budget_verified": true,
+      "metadata_source": "original best_model.zip/data, exported without loading serialized functions",
+      "original_best_model_sha256": "caddb45cafe3a4fcadd8bf12b2259e5f581c9608f62eae75a48c2ce59ae8a8e6",
+      "weights_included": false,
+      "stable_baselines3_version": "2.6.0",
+      "model_metadata": {
+        "seed": 202,
+        "num_timesteps": 163840,
+        "learning_rate": 0.0001,
+        "n_steps": 128,
+        "batch_size": 64,
+        "n_epochs": 5,
+        "gamma": 0.95,
+        "gae_lambda": 0.99,
+        "ent_coef": 0.0,
+        "policy_kwargs": {
+          "net_arch": [
+            64,
+            64
+          ]
+        },
+        "clip_range": 0.2
+      },
+      "environment": {
+        "transaction_cost": 0.001,
+        "turnover_limit": 0.5,
+        "etf_target_cap": 0.4,
+        "rebalance": "weekly_last_close_to_next_week_first_open",
+        "reward": "net_log_return_minus_weekly_equal_weight_log_return",
+        "state_dim": 49,
+        "action_dim": 7,
+        "cash_return": 0.0
+      },
+      "data_split": "train_2012_2022_val_2023_2024_test_2025_2026"
+    },
+    "v8_seed_42_200000": {
+      "version": "v8",
+      "seed": 42,
+      "requested_timesteps": 200000,
+      "training_steps_recorded": 200064,
+      "training_budget_verified": true,
+      "metadata_source": "original best_model.zip/data, exported without loading serialized functions",
+      "original_best_model_sha256": "38728306b870989d71450927f5fd5273783533b8db16eece4a8defafbbdad841",
+      "weights_included": false,
+      "stable_baselines3_version": "2.6.0",
+      "model_metadata": {
+        "seed": 42,
+        "num_timesteps": 184320,
+        "learning_rate": 0.0001,
+        "n_steps": 128,
+        "batch_size": 64,
+        "n_epochs": 5,
+        "gamma": 0.95,
+        "gae_lambda": 0.99,
+        "ent_coef": 0.0,
+        "policy_kwargs": {
+          "net_arch": [
+            64,
+            64
+          ]
+        },
+        "clip_range": 0.2
+      },
+      "environment": {
+        "transaction_cost": 0.001,
+        "turnover_limit": 0.5,
+        "etf_target_cap": 0.4,
+        "rebalance": "weekly_last_close_to_next_week_first_open",
+        "reward": "net_log_return_minus_weekly_equal_weight_log_return",
+        "state_dim": 49,
+        "action_dim": 7,
+        "cash_return": 0.0
+      },
+      "data_split": "train_2012_2022_val_2023_2024_test_2025_2026"
+    }
+  }
+}

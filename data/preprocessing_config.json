@@ -1,0 +1,176 @@
+{
+  "tickers": [
+    "QQQ",
+    "SPY",
+    "SCHD",
+    "SHY",
+    "IEF",
+    "TLT"
+  ],
+  "download": {
+    "library": "yfinance",
+    "start": "2011-10-20",
+    "end_exclusive": "2026-12-05",
+    "interval": "1d",
+    "auto_adjust": true,
+    "fields": [
+      "Open",
+      "Close"
+    ]
+  },
+  "features": {
+    "returns": [
+      1,
+      5,
+      20,
+      60
+    ],
+    "rsi": "Wilder 14, arithmetic seed then alpha=1/14",
+    "macd": "(EMA12-EMA26)/adjusted_close, adjust=False",
+    "volatility": "20 daily returns, sample std ddof=1"
+  },
+  "warmup_trading_rows_removed": 60,
+  "feature_columns": [
+    "QQQ_return_1",
+    "QQQ_return_5",
+    "QQQ_return_20",
+    "QQQ_return_60",
+    "QQQ_rsi_14",
+    "QQQ_macd",
+    "QQQ_volatility_20",
+    "SPY_return_1",
+    "SPY_return_5",
+    "SPY_return_20",
+    "SPY_return_60",
+    "SPY_rsi_14",
+    "SPY_macd",
+    "SPY_volatility_20",
+    "SCHD_return_1",
+    "SCHD_return_5",
+    "SCHD_return_20",
+    "SCHD_return_60",
+    "SCHD_rsi_14",
+    "SCHD_macd",
+    "SCHD_volatility_20",
+    "SHY_return_1",
+    "SHY_return_5",
+    "SHY_return_20",
+    "SHY_return_60",
+    "SHY_rsi_14",
+    "SHY_macd",
+    "SHY_volatility_20",
+    "IEF_return_1",
+    "IEF_return_5",
+    "IEF_return_20",
+    "IEF_return_60",
+    "IEF_rsi_14",
+    "IEF_macd",
+    "IEF_volatility_20",
+    "TLT_return_1",
+    "TLT_return_5",
+    "TLT_return_20",
+    "TLT_return_60",
+    "TLT_rsi_14",
+    "TLT_macd",
+    "TLT_volatility_20"
+  ],
+  "standard_scaler": {
+    "fit_split": "train only",
+    "with_mean": true,
+    "with_std": true,
+    "variance_ddof": 0,
+    "price_scaling": false,
+    "parameters_saved_in_original": false
+  },
+  "split_ranges": {
+    "train": [
+      "2012-01-01",
+      "2022-12-31"
+    ],
+    "validation": [
+      "2023-01-01",
+      "2024-12-31"
+    ],
+    "test": [
+      "2025-01-01",
+      "2026-12-04"
+    ]
+  },
+  "csv_snapshots": {
+    "train": {
+      "rows": 2758,
+      "numeric_columns": 54,
+      "start": "2012-01-18",
+      "end": "2022-12-30",
+      "sha256": "413a9dd476354ed6770a312b1ae3d581eaa6eb96236f8955ad47240ca635de1f"
+    },
+    "validation": {
+      "rows": 502,
+      "numeric_columns": 54,
+      "start": "2023-01-03",
+      "end": "2024-12-31",
+      "sha256": "a5b48831f089c844ad57269ae78a299cb1f1416ad22a2b57a38631d5f5eb813d"
+    },
+    "test": {
+      "rows": 483,
+      "numeric_columns": 54,
+      "start": "2025-01-02",
+      "end": "2026-12-04",
+      "sha256": "08467d268d0dbf5169e784a93820d12f0a7b94157c5ccd9d72461d5a456e8eb2"
+    }
+  },
+  "reproducibility": "Bundled CSVs are the exact model inputs. Re-downloading may change historical adjusted prices. Original scaler parameters and pre-warmup raw data were not retained.",
+  "observation_feature_columns": [
+    "QQQ_return_1",
+    "SPY_return_1",
+    "SCHD_return_1",
+    "SHY_return_1",
+    "IEF_return_1",
+    "TLT_return_1",
+    "QQQ_return_5",
+    "SPY_return_5",
+    "SCHD_return_5",
+    "SHY_return_5",
+    "IEF_return_5",
+    "TLT_return_5",
+    "QQQ_return_20",
+    "SPY_return_20",
+    "SCHD_return_20",
+    "SHY_return_20",
+    "IEF_return_20",
+    "TLT_return_20",
+    "QQQ_return_60",
+    "SPY_return_60",
+    "SCHD_return_60",
+    "SHY_return_60",
+    "IEF_return_60",
+    "TLT_return_60",
+    "QQQ_rsi_14",
+    "SPY_rsi_14",
+    "SCHD_rsi_14",
+    "SHY_rsi_14",
+    "IEF_rsi_14",
+    "TLT_rsi_14",
+    "QQQ_macd",
+    "SPY_macd",
+    "SCHD_macd",
+    "SHY_macd",
+    "IEF_macd",
+    "TLT_macd",
+    "QQQ_volatility_20",
+    "SPY_volatility_20",
+    "SCHD_volatility_20",
+    "SHY_volatility_20",
+    "IEF_volatility_20",
+    "TLT_volatility_20"
+  ],
+  "observation_weight_order": [
+    "QQQ",
+    "SPY",
+    "SCHD",
+    "SHY",
+    "IEF",
+    "TLT",
+    "CASH"
+  ]
+}
